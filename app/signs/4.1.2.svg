@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <circle cx="350" cy="350" r="350"/>
+    <circle cx="350" cy="350" r="346" style="fill:white;"/>
+    <circle cx="350" cy="350" r="329" style="fill:rgb(13,105,225);"/>
+    <clipPath id="_clip1">
+        <circle cx="350" cy="350" r="329"/>
+    </clipPath>
+    <g clip-path="url(#_clip1)">
+        <path d="M0,396L455,396L455,463C455,465.762 456.759,466.616 458.93,464.909L601.07,353.091C603.241,351.384 603.241,348.616 601.07,346.909L458.93,235.091C456.759,233.384 455,234.238 455,237L455,304L0,304L0,396Z" style="fill:white;"/>
+    </g>
+</svg>

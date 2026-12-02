@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <circle cx="350" cy="350" r="350"/>
+    <circle cx="350" cy="350" r="346" style="fill:white;"/>
+    <circle cx="350" cy="350" r="329" style="fill:rgb(13,105,225);"/>
+    <clipPath id="_clip1">
+        <circle cx="350" cy="350" r="329"/>
+    </clipPath>
+    <g clip-path="url(#_clip1)">
+        <path d="M339,700L339,230L395,230C397.762,230 398.635,228.226 396.951,226.037L303.049,103.963C301.365,101.774 298.635,101.774 296.951,103.963L203.049,226.037C201.365,228.226 202.238,230 205,230L261,230L261,700L339,700Z" style="fill:white;"/>
+        <path d="M261,600L261,450.5C261,395.546 305.546,351 360.5,351L460,351L460,295C460,292.238 461.774,291.365 463.963,293.049L585.244,386.342C587.871,388.362 587.871,391.638 585.244,393.658L463.963,486.951C461.774,488.635 460,487.762 460,485L460,429L399,429C365.862,429 339,455.862 339,489L339,600L261,600Z" style="fill:white;"/>
+    </g>
+</svg>

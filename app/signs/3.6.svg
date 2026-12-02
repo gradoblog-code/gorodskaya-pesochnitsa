@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <circle cx="350" cy="350" r="350"/>
+    <circle cx="350" cy="350" r="346" style="fill:white;"/>
+    <circle cx="350" cy="350" r="328.5" style="fill:rgb(220,30,35);"/>
+    <circle cx="350" cy="350" r="281.5" style="fill:white;"/>
+    <path d="M202,412C194.268,412 188,405.732 188,398L188,344C188,336.268 193.691,327.373 200.711,324.133L201.289,323.867C208.309,320.627 220.268,318 228,318L286,318C293.732,318 300,311.732 300,304L300,238.63C300,232.759 303.582,224.866 308,221C312.418,217.134 320.759,214 326.63,214L408.101,214C413.568,214 421.134,217.134 425,221C428.866,224.866 432,232.432 432,237.899L432,304C432,311.732 438.244,318.551 445.946,319.231L487.243,322.874C494.289,323.496 504.477,327.582 510,332C515.523,336.418 520,345.733 520,352.806L520,398C520,405.732 513.732,412 506,412L202,412Z"/>
+    <path d="M406,232C410.415,232 414,235.585 414,240L414,292C414,296.415 410.415,300 406,300L326,300C321.585,300 318,296.415 318,292L318,240C318,235.585 321.585,232 326,232L406,232Z" style="fill:white;"/>
+    <path d="M466,248C468.208,248 470,249.792 470,252L470,326C470,328.208 468.208,330 466,330L456,330C453.792,330 452,328.208 452,326L452,252C452,249.792 453.792,248 456,248L466,248Z"/>
+    <circle cx="254" cy="424" r="102" style="fill:white;"/>
+    <circle cx="254" cy="424" r="90"/>
+    <circle cx="254" cy="424" r="24" style="fill:white;"/>
+    <circle cx="478" cy="446" r="66" style="fill:white;"/>
+    <circle cx="478" cy="446" r="56"/>
+    <circle cx="478" cy="446" r="16" style="fill:white;"/>
+</svg>

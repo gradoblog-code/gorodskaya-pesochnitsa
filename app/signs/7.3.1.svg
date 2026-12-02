@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M620,190C647.596,190 670,212.404 670,240L670,460C670,487.596 647.596,510 620,510L80,510C52.404,510 30,487.596 30,460L30,240C30,212.404 52.404,190 80,190L620,190Z"/>
+    <path d="M620,205C639.317,205 655,220.683 655,240L655,460C655,479.317 639.317,495 620,495L80,495C60.683,495 45,479.317 45,460L45,240C45,220.683 60.683,205 80,205L620,205Z" style="fill:white;"/>
+    <clipPath id="_clip1">
+        <path d="M620,205C639.317,205 655,220.683 655,240L655,460C655,479.317 639.317,495 620,495L80,495C60.683,495 45,479.317 45,460L45,240C45,220.683 60.683,205 80,205L620,205Z"/>
+    </clipPath>
+    <g clip-path="url(#_clip1)">
+        <path d="M20,377.5C20,379.157 21.343,380.5 23,380.5L455,380.5L455,434C455,436.762 456.936,437.876 459.324,436.489L605.676,351.511C608.064,350.124 608.064,347.876 605.676,346.489L459.324,261.511C456.936,260.124 455,261.238 455,264L455,317.5L23,317.5C21.343,317.5 20,318.843 20,320.5L20,377.5Z"/>
+    </g>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M470,0C483.246,0 494,10.754 494,24L494,676C494,689.246 483.246,700 470,700L230,700C216.754,700 206,689.246 206,676L206,24C206,10.754 216.754,0 230,0L470,0Z"/>
+    <path d="M470,4C481.038,4 490,12.962 490,24L490,676C490,687.038 481.038,696 470,696L230,696C218.962,696 210,687.038 210,676L210,24C210,12.962 218.962,4 230,4L470,4Z" style="fill:white;"/>
+    <clipPath id="_clip1">
+        <path d="M470,4C481.038,4 490,12.962 490,24L490,676C490,687.038 481.038,696 470,696L230,696C218.962,696 210,687.038 210,676L210,24C210,12.962 218.962,4 230,4L470,4Z"/>
+    </clipPath>
+    <g clip-path="url(#_clip1)">
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,-17.695526,-297.279221)">
+            <rect x="50" y="-193" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,74.228355,-259.203102)">
+            <rect x="50" y="-63" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,166.152237,-221.126984)">
+            <rect x="50" y="67" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,258.076118,-183.050865)">
+            <rect x="50" y="197" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,350,-144.974747)">
+            <rect x="50" y="327" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,441.923882,-106.898628)">
+            <rect x="50" y="457" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,533.847763,-68.82251)">
+            <rect x="50" y="587" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,625.771645,-30.746391)">
+            <rect x="50" y="717" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+        <g transform="matrix(0.707107,0.707107,-0.707107,0.707107,717.695526,7.329727)">
+            <rect x="50" y="847" width="600" height="46" style="fill:rgb(220,30,35);"/>
+        </g>
+    </g>
+</svg>

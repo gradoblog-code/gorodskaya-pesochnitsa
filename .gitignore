@@ -1,0 +1,13 @@
+# отладочный канал режима разработчика
+debug/
+
+# сборка и зависимости
+dist/
+node_modules/
+package-lock.json
+
+# служебные файлы
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

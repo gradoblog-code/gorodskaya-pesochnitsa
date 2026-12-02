@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M0,212C0,195.431 13.431,182 30,182L670,182C686.569,182 700,195.431 700,212L700,488C700,504.569 686.569,518 670,518L30,518C13.431,518 0,504.569 0,488L0,212Z"/>
+    <path d="M4,212C4,197.64 15.64,186 30,186L670,186C684.36,186 696,197.64 696,212L696,488C696,502.36 684.36,514 670,514L30,514C15.64,514 4,502.36 4,488L4,212Z" style="fill:white;"/>
+    <path d="M16,216C16,206.059 24.059,198 34,198L666,198C675.941,198 684,206.059 684,216L684,484C684,493.941 675.941,502 666,502L34,502C24.059,502 16,493.941 16,484L16,216Z" style="fill:rgb(13,105,225);"/>
+    <clipPath id="_clip1">
+        <path d="M16,216C16,206.059 24.059,198 34,198L666,198C675.941,198 684,206.059 684,216L684,484C684,493.941 675.941,502 666,502L34,502C24.059,502 16,493.941 16,484L16,216Z"/>
+    </clipPath>
+    <g clip-path="url(#_clip1)">
+        <path d="M114,240L114,406L89,406C86.791,406 85.983,407.497 87.195,409.344L124.805,466.656C126.017,468.503 127.983,468.503 129.195,466.656L166.805,409.344C168.017,407.497 167.209,406 165,406L140,406L140,240L114,240Z" style="fill:white;"/>
+        <path d="M363,470L363,304L388,304C390.209,304 391.017,302.503 389.805,300.656L352.195,243.344C350.983,241.497 349.017,241.497 347.805,243.344L310.195,300.656C308.983,302.503 309.791,304 312,304L337,304L337,470L363,470Z" style="fill:white;"/>
+        <path d="M586,470L586,304L611,304C613.209,304 614.017,302.503 612.805,300.656L575.195,243.344C573.983,241.497 572.017,241.497 570.805,243.344L533.195,300.656C531.983,302.503 532.791,304 535,304L560,304L560,470L586,470Z" style="fill:white;"/>
+        <rect x="232" y="0" width="12" height="700" style="fill:white;"/>
+        <rect x="456" y="198" width="12" height="30" style="fill:white;"/>
+        <rect x="456" y="248" width="12" height="30" style="fill:white;"/>
+        <rect x="456" y="298" width="12" height="30" style="fill:white;"/>
+        <rect x="456" y="348" width="12" height="30" style="fill:white;"/>
+        <rect x="456" y="398" width="12" height="30" style="fill:white;"/>
+        <rect x="456" y="448" width="12" height="30" style="fill:white;"/>
+        <rect x="456" y="498" width="12" height="4" style="fill:white;"/>
+    </g>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <circle cx="350" cy="350" r="350"/>
+    <circle cx="350" cy="350" r="346" style="fill:white;"/>
+    <circle cx="350" cy="350" r="328.5" style="fill:rgb(220,30,35);"/>
+    <circle cx="350" cy="350" r="281.5" style="fill:white;"/>
+    <clipPath id="_clip1">
+        <circle cx="350" cy="350" r="281.5"/>
+    </clipPath>
+    <g clip-path="url(#_clip1)">
+        <path d="M94.78,292.876C93.245,291.288 92,291.791 92,294L92,406C92,408.209 93.245,408.712 94.78,407.124L147.22,352.876C148.755,351.288 148.755,348.712 147.22,347.124L94.78,292.876Z"/>
+        <path d="M605.22,292.876C606.755,291.288 608,291.791 608,294L608,406C608,408.209 606.755,408.712 605.22,407.124L552.78,352.876C551.245,351.288 551.245,348.712 552.78,347.124L605.22,292.876Z"/>
+    </g>
+</svg>

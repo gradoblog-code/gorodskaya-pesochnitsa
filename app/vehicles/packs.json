@@ -1,0 +1,68 @@
+[
+{
+"id": "hd120-v2",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/91f2d042-e970-4103-962e-380ac8a14c9e.zip",
+"note": "Машины 120 px/м без потерь, включая три четверти (132 МБ)"
+},
+{
+"id": "ot-v1",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/5c35125b-d87f-4104-bb3e-4b2cbb49e03b.zip",
+"note": "Общественный транспорт, лето"
+},
+{
+"id": "green-v1",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/dddf5a92-efec-49eb-8cb3-e25afff5c9e8.zip",
+"note": "Дерево, ель, куст"
+},
+{
+"id": "people-nb-v1",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/ee5c91fe-8eae-4036-9888-973197074ddb.zip",
+"note": "Люди (Nano Banana 2.1), 10 персонажей, 4 вида"
+},
+{
+"id": "green-top-v1",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/71490167-d4e5-4864-9c15-7380d395e834.zip",
+"note": "Деревья, ель, куст — вид сверху для глобуса"
+},
+{
+"id": "globe-v2",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/2e8d8391-24ff-4b7e-a49c-c3cb07b6a81b.zip",
+"note": "Глобус: дерево/ель/куст без светового акцента, пешеходы сверху"
+},
+{
+"id": "globe-v3",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/5d1bf240-2b1e-4fc5-aec8-efd634620694.zip",
+"note": "Глобус: пешеходы сверху без ног (по эталонам)"
+},
+{
+"id": "tram-top-v1",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/23df4962-5e3f-4f88-acf8-8d611d246b6a.zip",
+"note": "Трамвай: вид сверху по секциям (кабина, средние)"
+},
+{
+"id": "trees-night-v1",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/153b7eb6-7cba-44d2-993d-af1cc5f2f46f.zip",
+"note": "Деревья ночью: свет фонаря сбоку и сверху, тёмный куст"
+},
+{
+"id": "trees-night-v2",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/36bb0973-4b4e-4021-a91b-7da26501f1bf.zip",
+"note": "Дерево ночью: 8 сторон подсветки с контурным светом"
+},
+{
+"id": "trees-night-v3",
+"dir": "hd",
+"url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37yJ6NK6wFDF5EH2JMroRUoC3eS/6a4f1219-decd-4c3d-9848-12c794e81667.zip",
+"note": "Дерево ночью: подсветка с двух сторон, с четырёх и со всех"
+}
+]

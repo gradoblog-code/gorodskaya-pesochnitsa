@@ -1,0 +1,56 @@
+{
+  "name": "gorodskaya-pesochnitsa",
+  "productName": "Городская Песочница",
+  "version": "0.3.5",
+  "description": "Редактор профилей улиц и симуляция трафика — Алматы",
+  "main": "main.js",
+  "author": "Городская Песочница",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "kz.almaty.gorodskaya-pesochnitsa",
+    "productName": "Городская Песочница",
+    "artifactName": "GorodskayaPesochnitsa-Setup-${version}.${ext}",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false,
+      "executableName": "GorodskayaPesochnitsa"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Городская Песочница",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "language": "1049",
+      "installerLanguages": [
+        "ru_RU"
+      ],
+      "multiLanguageInstaller": false
+    },
+    "asar": false
+  }
+}

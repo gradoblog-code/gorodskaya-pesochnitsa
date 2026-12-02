@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 700 700" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <circle cx="350" cy="350" r="350"/>
+    <circle cx="350" cy="350" r="346" style="fill:white;"/>
+    <circle cx="350" cy="350" r="329" style="fill:rgb(13,105,225);"/>
+    <path d="M250,580L250,358C250,308.293 290.293,268 340,268L440,268L440,332L330,332C321.163,332 314,339.163 314,348L314,580L250,580Z" style="fill:white;"/>
+    <path d="M430,200C430,197.791 431.423,197.088 433.177,198.43L562.823,297.57C564.577,298.912 564.577,301.088 562.823,302.43L433.177,401.57C431.423,402.912 430,402.209 430,400L430,200Z" style="fill:white;"/>
+</svg>
