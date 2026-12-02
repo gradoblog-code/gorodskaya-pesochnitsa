@@ -2,7 +2,7 @@
   "name": "gorodskaya-pesochnitsa",
   "productName": "Городская Песочница",
   "version": "0.3.5",
-  "description": "Редактор профилей улиц и симуляция трафика — Алматы",
+  "description": "Редактор профилей улиц и симуляция трафика",
   "main": "main.js",
   "author": "Городская Песочница",
   "license": "UNLICENSED",
@@ -52,5 +52,9 @@
       "multiLanguageInstaller": false
     },
     "asar": false
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
   }
 }
