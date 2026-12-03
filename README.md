@@ -9,8 +9,8 @@
 ## Скачать и установить
 
 <p align="center">
-  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/latest/download/GorodskayaPesochnitsa-Setup-0.3.5.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.3.5-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
-  <sub>версия 0.3.5 · установщик 270 МБ · Windows 10 и 11 · <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases">все версии</a></sub>
+  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/download/v0.3.6/GorodskayaPesochnitsa-Setup-0.3.6.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.3.6-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
+  <sub>версия 0.3.6 · установщик 270 МБ · Windows 10 и 11 · <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases">все версии</a></sub>
 </p>
 
 1. Нажмите на ссылку «Скачать» выше — файл установщика скачается.
