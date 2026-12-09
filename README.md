@@ -5,8 +5,8 @@
 <p align="center"><b>Рисуйте улицы, собирайте перекрёстки — и смотрите, как по ним поедут машины, трамваи, велосипедисты и пойдут пешеходы.</b></p>
 
 <p align="center">
-  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/latest/download/GorodskayaPesochnitsa-Setup-Windows.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.4.1-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
-  <sub>версия 0.4.1 · установщик 265 МБ · Windows 10 и 11 · бесплатно · <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases">все версии</a></sub>
+  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/latest/download/GorodskayaPesochnitsa-Setup-Windows.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.4.2-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
+  <sub>версия 0.4.2 · установщик 265 МБ · Windows 10 и 11 · бесплатно · <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases">все версии</a></sub>
 </p>
 
 <p align="center">
@@ -14,11 +14,14 @@
 </p>
 
 <table><tr><td>
-<b>✨ Новое в 0.4.1 — обратная связь и обновление в один клик</b><br><br>
-• <b>💡 Предложить функцию и 🐞 Сообщить об ошибке</b> прямо из программы: описание, снимок карты и фрагмент проекта — файлом, задачей на GitHub или письмом; к ошибке сами прикладываются журнал и версия.<br>
-• <b>Обновление в один клик:</b> «Скачать и установить» на плашке новой версии — проект сохранится, установщик запустится сам.<br>
-• <b>«Что нового»</b> — короткое окно после обновления.<br>
-<sub>В 0.4.0: кольцевые пересечения одной кнопкой, треугольники видимости, стрелки 6 м для скоростных улиц, предложение расставить знаки. <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/latest">Подробнее — в описании релиза</a></sub>
+<b>✨ Новое в 0.4.2 — анализ улицы, умные переходы, автобусы</b><br><br>
+• <b>Улица глазами разных людей:</b> маршрут для пешехода, пожилого человека, родителя с коляской и человека на коляске — время, ожидание и проблемные переходы; отчёт «Доступная среда».<br>
+• <b>Шум, выбросы и снег:</b> уровень шума у тротуаров, CO₂ и куда уходит снег после уборки.<br>
+• <b>Вид с уровня глаз</b> — перспектива улицы по профилю.<br>
+• <b>Переходы рисуются сами:</b> тротуар или велодорожка через проезжую часть — переход или переезд, в том числе косой и на соединителях.<br>
+• <b>Велопарковки, маршруты на остановках, зелёная волна.</b><br>
+• <b>Симуляция:</b> автобусы держатся правой полосы и встают вплотную к остановке, пассажиры ждут на платформе, аварии редки, машины не встают намертво.<br>
+<sub>В 0.4.1: обратная связь из программы и обновление в один клик. <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/latest">Подробнее — в описании релиза</a></sub>
 </td></tr></table>
 
 ---
