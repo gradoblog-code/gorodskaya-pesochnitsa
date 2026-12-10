@@ -5,7 +5,7 @@
 <p align="center"><b>Рисуйте улицы, собирайте перекрёстки — и смотрите, как по ним поедут машины, трамваи, велосипедисты и пойдут пешеходы.</b></p>
 
 <p align="center">
-  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/latest/download/GorodskayaPesochnitsa-Setup-Windows.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.4.3-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
+  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/download/v0.4.3/GorodskayaPesochnitsa-Setup-0.4.3.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.4.3-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
   <sub>версия 0.4.3 · установщик 265 МБ · Windows 10 и 11 · бесплатно · <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases">все версии</a></sub>
 </p>
 
