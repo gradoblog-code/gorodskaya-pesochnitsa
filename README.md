@@ -7,8 +7,8 @@
 <p align="center"><b>Нарисуйте улицу на карте, запустите по ней машины, трамваи и людей, а потом снимите её как настоящую: с объективом, погодой и светом.</b></p>
 
 <p align="center">
-  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B8-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
-  <sub>версия 0.5.50 готовится к публикации, пока доступна 0.5.0 · Windows 10 и 11 · бесплатно · русский, English, қазақша</sub>
+  <a href="https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/download/v0.5.50/GorodskayaPesochnitsa-Setup-0.5.50.exe"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%200.5.50-2ea043?style=for-the-badge" alt="Скачать для Windows" height="44"></a><br>
+  <sub>версия 0.5.50, последний выпуск · установщик 493 МБ · Windows 10 и 11 · бесплатно · русский, English, қазақша</sub>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@
 | **[Аналитика](#движение-и-аналитика)** | Замер из нескольких прогонов, сравнение «было и стало», таблица для Excel |
 | **Звук** | Город, дождь, моторы, трамвай, сирены и шаги |
 
-Полный список есть в [описании выпуска](https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases).
+Полный список есть в [описании выпуска](https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/tag/v0.5.50).
 
 ---
 
@@ -288,7 +288,7 @@ SäuleRender это программа для визуализации, встр
 
 ## Скачать и установить
 
-1. Скачайте установщик [со страницы выпуска](https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases).
+1. Скачайте установщик [со страницы выпуска](https://github.com/gradoblog-code/gorodskaya-pesochnitsa/releases/tag/v0.5.50).
 2. Откройте его и нажимайте «Далее». Права администратора не нужны.
 3. Запустите «Городскую Песочницу» с рабочего стола или из меню «Пуск».
 
